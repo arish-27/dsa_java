@@ -185,3 +185,9 @@
 /wordpattern.class
 /zerostoend.class
 *.class
+.idea/
+.vscode/
+.github/
+.sixth/
+.classpath
+.project
